@@ -1,0 +1,10 @@
+[
+  {
+    "title": "Sample Review",
+    "review": "This is a sample review text.",
+    "date": "2024-01-01",
+    "rating": 4.5,
+    "reviewer": "John Doe",
+    "source": "G2"
+  }
+]

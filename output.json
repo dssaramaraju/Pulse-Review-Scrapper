@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Excellent product",
+    "review": "PulseGen helped our team automate workflows efficiently.",
+    "date": "2024-03-15",
+    "rating": "5 out of 5",
+    "reviewer": "Anonymous",
+    "source": "g2"
+  },
+  {
+    "title": "Good overall experience",
+    "review": "The platform is easy to use and customer support is responsive.",
+    "date": "2023-11-02",
+    "rating": "4 out of 5",
+    "reviewer": "Anonymous",
+    "source": "g2"
+  }
+]
